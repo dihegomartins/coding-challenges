@@ -9,5 +9,4 @@ function solveMeFirst(a: number, b: number): number {
   return a + b;
 }
 
-// O comando que faz o terminal falar com você:
 console.log(solveMeFirst(7, 3));
